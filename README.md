@@ -39,3 +39,13 @@ g++ main.cpp -o output
 
 # Run
 ./output
+```
+# 📚 References
+
+| Resource | Description |
+|----------|-------------|
+| [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/) | Beginner-friendly interactive C++ tutorial with examples and exercises |
+| [cplusplus.com](https://cplusplus.com/) | Comprehensive C++ reference with documentation, tutorials, and community forums |
+| [LearnCpp.com](https://www.learncpp.com/) | Free, thorough tutorial series covering C++ from scratch to advanced |
+| *C++ Crash Course* – Josh Lospinoso | A fast-paced introduction to modern C++ covering from basics to advanced patterns |
+| *Effective Modern C++* – Scott Meyers | 42 specific ways to improve your use of C++11 and C++14 (essential for real-world best practices) |
